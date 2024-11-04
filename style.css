@@ -1,6 +1,20 @@
 
-nav{
-    
+nav ul{
+    list-style-type: none;
+    margin: 10px;
+    padding:10px;
+    overflow:scroll;
+    text-align: center;
+}
+nav li{
+    float:left;
+
+}
+div {
+    width:50%;
+}
+img{
+    width:100%;
 }
 .d{
     color:rgb(73, 23, 0);
