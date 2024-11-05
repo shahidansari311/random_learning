@@ -32,11 +32,11 @@ img{
 }
 
 header {
-        background-color: rgb(255, 148, 148);
+        background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDsou-9Yj0s2NTQ1pGx4zvMQj12BW1NUvgLA&s);
         position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
+        top: 8px;
+        left: 8px;
+        right: 8px;
         height: 80px;
         display: flex;
         align-items: center;
@@ -50,15 +50,17 @@ header * {
 
     }
 header li {
-    color: blueviolet;
+    color: rgb(37, 85, 39);
     margin: 20px;
     font-size: 45px;
-    border:solid  ;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
     
 header li a {
-        color: rgb(0, 60, 255);
-        text-decoration:solid ;
+
+    color: rgb(26, 114, 4);
+    text-decoration:solid ;
         
     }
 
