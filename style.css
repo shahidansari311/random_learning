@@ -1,14 +1,14 @@
 
-nav ul{
-    list-style-type: none;
-    margin: 10px;
-    padding:10px;
-    overflow:scroll;
-    text-align: center;
+a{
+    text-decoration: dotted;
+    color: cadetblue;
+    display: block;
+    font-weight: bold;
+    
 }
-nav li{
-    float:left;
-
+nav a:hover a:active{
+    text-decoration: none;
+    color: rgb(0, 136, 255);
 }
 #mymargin{
     background-color: aqua;
@@ -17,7 +17,7 @@ nav li{
     
 }
 div {
-    width:50%;
+    width:100%;
 }
 img{
     width:100%;
@@ -30,3 +30,35 @@ img{
     color: blueviolet;
     font-size: 25px;
 }
+
+header {
+        background-color: rgb(255, 148, 148);
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        text-decoration: dotted;
+        color: aqua;
+    }
+    
+header * {
+        display: inline;
+        border: 10px;
+
+    }
+header li {
+    color: blueviolet;
+    margin: 20px;
+    font-size: 45px;
+    border:solid  ;
+    }
+    
+header li a {
+        color: rgb(0, 60, 255);
+        text-decoration:solid ;
+        
+    }
+
