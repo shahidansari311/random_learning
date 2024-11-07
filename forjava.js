@@ -3,8 +3,10 @@ alert("new message");  ///this is for a demo
 Anything here will be removed
 */
 console.log("reacged there");
-var a="Hello world";
-var b=10;
-var c=true;
+var a=0;
+myfunction();
 
-document.write(a);
+function myfunction(b){
+    a++;
+    console.log("Hello world", +a);
+}
