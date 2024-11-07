@@ -55,6 +55,12 @@ switch(a){
             */
 
 
-var a=9;
+var a=6;
+--a;
+console.log(a);
 var b=(a==5? 'yes' : 'no' );
 console.log(b);
+
+
+var d=Math.floor(Math.random()*100);
+console.log(d);
