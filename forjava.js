@@ -25,6 +25,10 @@ function addme(a,b){
  }
     */
 
+
+
+/*
+           CONDITIONAL
  var a=false;
  if(a==false){
     document.write("A is false after checking");
@@ -32,3 +36,25 @@ function addme(a,b){
  else if(a==true){
     document.write("A is true after checking");
  }
+    */
+
+
+/*  SWITCH
+var a=3;
+switch(a){
+    case 5:
+        document.write("Case 1 meet");
+        break;
+        case 3:
+            document.write("Case 2 met");
+            break;s
+        default:
+            document.write("none");
+            break;
+}
+            */
+
+
+var a=9;
+var b=(a==5? 'yes' : 'no' );
+console.log(b);
