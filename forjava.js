@@ -69,7 +69,7 @@ console.log(d);
 */
 
 
-
+/*      LOOP
 var a=10;
 
 while(a<=20){
@@ -80,3 +80,22 @@ a++;
 for(b=0;b<10;b++){
     document.write("my new value for b = " + b + '<br>');
 }
+    */
+
+
+var myarray= ['one'];
+
+console.log(myarray);
+console.log(myarray[0]);
+myarray.push('two');
+console.log(myarray);
+console.log(myarray[1]);
+
+myobject={name:'shahid',age:18};
+console.log(myobject);
+console.log(myobject['name']);
+
+
+mynewarray= new Array('one');
+console.log(mynewarray);
+console.log(mynewarray[0]);
