@@ -53,8 +53,10 @@ switch(a){
             break;
 }
             */
+           
 
 
+/*   Calculation
 var a=6;
 --a;
 console.log(a);
@@ -64,3 +66,17 @@ console.log(b);
 
 var d=Math.floor(Math.random()*100);
 console.log(d);
+*/
+
+
+
+var a=10;
+
+while(a<=20){
+document.write("my new value for a = " +a + '<br>');
+a++;
+}
+
+for(b=0;b<10;b++){
+    document.write("my new value for b = " + b + '<br>');
+}
