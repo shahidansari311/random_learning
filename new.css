@@ -30,6 +30,7 @@ a:hover {
     color:cadetblue;
     text-decoration: underline;
 }
+/*
 .b{
     background-color: green;
     width: 400px;
@@ -56,4 +57,33 @@ a:hover {
     top: 80px;
     left: 40px;
     z-index: 1;
+} */
+ul li{
+    list-style-type: disc;
+    
+}
+.saa{
+    width: 150px;
+    height:150px;
+    background-color: red;
+    animation-name: shahid;
+    animation-duration: 4s;
+    position:relative;
+}
+@keyframes shahid{
+    0%{background-color: red;
+        left:0px;
+    }
+    25% {
+        background-color: white;
+        left:50px;
+    }
+    50%{
+        background-color: blue;
+        left:100px;
+    }
+    100%{
+        background-color: black;
+        left: 200px;
+    }
 }
