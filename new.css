@@ -104,3 +104,10 @@ ul li{
 .f{
    transform: rotateZ(150deg);
 }
+p{
+    border: 20px groove;
+    border-bottom-color:aquamarine;
+    border-top-color:black;
+    border-left-color: blueviolet;
+    border-right-color: brown;
+}
