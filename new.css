@@ -104,13 +104,13 @@ ul li{
 .f{
    transform: rotateZ(150deg);
 }
-p{
+/*p{
     border: 20px groove;
     border-bottom-color:aquamarine;
     border-top-color:black;
     border-left-color: blueviolet;
     border-right-color: brown;
-}
+}*/
 
 nav{
     padding-left: 15px;
@@ -131,13 +131,13 @@ nav:hover{
     width: 200px;
     height: 150px;
 }
-.o{
+/*.o{
     padding: 5px;
     margin: 5px;
     width: 300px;
     height: 100px;
     overflow: scroll;
-}
+}*/
 .y{
     height: 100px;
     background: radial-gradient(pink,green,orange);
@@ -146,4 +146,9 @@ img{
     height: 25%;
     width: 25%;
     border: 3px solid red;
+}
+p{
+    background-image: url(abc.jpg) ;
+    background-repeat: no-repeat;
+    
 }
