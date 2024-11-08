@@ -28,4 +28,32 @@ a:visited{
 }
 a:hover {
     color:cadetblue;
+    text-decoration: underline;
+}
+.b{
+    background-color: green;
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    top: 0px;
+    left: 120px;
+    z-index: 3;
+}
+.c{
+    background-color: red;
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    z-index: 2;
+}
+.d{
+    background-color: white;
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    top: 80px;
+    left: 40px;
+    z-index: 1;
 }
