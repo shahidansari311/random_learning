@@ -142,3 +142,8 @@ nav:hover{
     height: 100px;
     background: radial-gradient(pink,green,orange);
 } 
+img{
+    height: 25%;
+    width: 25%;
+    border: 3px solid red;
+}
