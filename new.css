@@ -118,3 +118,12 @@ nav{
     padding-right: 20px;
     padding-bottom: 15px;
 }
+.shahid{
+    border-top-left-radius: 75%;
+    border-top-right-radius: 50%;
+    border-end-end-radius: 75%;
+    background-color: aquamarine;
+    padding: 20px;
+    width: 200px;
+    height: 150px;
+}
