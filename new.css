@@ -111,3 +111,10 @@ p{
     border-left-color: blueviolet;
     border-right-color: brown;
 }
+
+nav{
+    padding-left: 15px;
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-bottom: 15px;
+}
