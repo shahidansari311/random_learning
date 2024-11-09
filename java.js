@@ -1,3 +1,19 @@
+var act="3456";
+var pin;
+var count=0;
+do{
+    pin=prompt("enter your pin :", "Here ");
+    count++;
+}
+while(pin!=act && count<3);
+if(pin==act){
+    document.write("welcome user");
+}
+else{
+    document.write("account locked");
+}
+document.write("<br/");
+
 var arr=new Array(7,8,2,1,4,3,6);
 var i,j,temp;
 document.write("<br>  before sort........<br>");
@@ -27,3 +43,6 @@ for(i=1;i<=num;i++){
     pro=pro*i;
 }
 document.write("factorial :" + pro);
+document.write("<br/");
+
+
