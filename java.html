@@ -18,7 +18,22 @@
 }
 
     </script>-->
-    <script src="java.js">
+    <script >
+        var arr=new Array("imgab.jpeg","imgcd.jpeg","imgef.jpeg","imggh.jpeg");
+var i=1;
+var ref;
+function pic(){
+    document.images[0].src=arr[i];
+    i++
+    if (i<3)
+        i=0;
+}
+function start(){
+    ref=setInterval("pic()",60);
+}
+function stop(){
+    clearInterval(ref);
+}
     
     </script>
 </head>
@@ -28,9 +43,7 @@
         enter name :<input type="text" name="customer">
         <input type="button" value="set cookie" onclick=" writecookie();"/>
     </form>-->
-    <p>
-
-    </p>
+   
    <!--- <form>
           <input type="button" value="say hello" onclick="hello();">
      </form>-->
@@ -38,5 +51,6 @@
     
     <!--<img name="img1" onmouseover="mouseover()" onmouseout="mouseout()">-->
     
+    <img src="imgab.jpeg" name="img3" onmouseover="stop()" onmouseout="start()">
 </body>
 </html>

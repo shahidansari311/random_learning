@@ -146,3 +146,18 @@ else{
     alert(error);
 }*/
 
+var arr=new Array("imgab.jpeg","imgcd.jpeg","imgef.jpeg","imggh.jpeg");
+var i=1;
+var ref;
+function pic(){
+    document.images[0].src=arr[i];
+    i++
+    if(i<3)
+        i=0;
+}
+function start(){
+    ref=setInterval("pic()",1000);
+}
+function stop(){
+    clearInterval(ref);
+}
