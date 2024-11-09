@@ -78,14 +78,23 @@ document.write("<br/");
     }
 }*/
 
-function mouseover(){
-    document.images[img1].src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR__zJOFi3ef7eGRIlVWo2DKdUXKrCq8dBwtQ&s"
+/*function mouseover(){
+    document.images["img1"].src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR__zJOFi3ef7eGRIlVWo2DKdUXKrCq8dBwtQ&s"
 }
 
 function mouseout(){
-    document.images[img1].src="https://fps.cdnpk.net/images/home/subhome-ai.webp?w=649&h=649"
+    document.images["img1"].src="https://fps.cdnpk.net/images/home/subhome-ai.webp?w=649&h=649"
 }
 
 function load(){
-    document.images[img1].src="https://th.bing.com/th/id/OIG1.wQ7nqzXG6LLji1s3MrOP"
+    document.images["img1"].src="https://th.bing.com/th/id/OIG1.wQ7nqzXG6LLji1s3MrOP"
+}*/
+
+
+var num=parseInt(prompt("enter the number ","here"));
+var count=0;
+while(num>0){
+    num=Math.trunc(num/10);
+    count++;
 }
+document.write("digits :" , +count);
