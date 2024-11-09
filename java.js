@@ -47,7 +47,7 @@ document.write("<br/");
 
 */
 
-function writecookie()
+/*function writecookie()
 {
     if(document.myform.customer.value=="")
     {
@@ -57,4 +57,8 @@ function writecookie()
     cookievalue= escape(document.myform.customer.value) + ":" ;
     document.cookie= "name" + cokkievalue;
     document.write("setting cookies : " + "name =" + cookievalue);
+}*/
+
+function hello(){
+    document.write("hello world!");
 }
