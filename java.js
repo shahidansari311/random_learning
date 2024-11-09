@@ -100,6 +100,14 @@ while(num>0){
 document.write("digits :" , +count);
 */
 
-function redirect(){
+/*function redirect(){
     window.location="http://github.com/"
 }
+    */
+
+
+var uid=prompt("enter user id",'user id');
+var pwd=prompt("enter password", "password");
+
+var message=(uid=="shahid" || pwd =="1234") ? "welcome" :"invalid user"
+alert(message);
