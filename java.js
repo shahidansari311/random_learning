@@ -63,7 +63,7 @@ document.write("<br/");
     document.write("hello world!");
 }*/
 
-function myfunc(){
+/*function myfunc(){
     var a=100
     try{
         var s = a.toUpperCase();
@@ -76,4 +76,16 @@ function myfunc(){
     finally{
         alert("finally always execute");
     }
+}*/
+
+function mouseover(){
+    document.images[img1].src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR__zJOFi3ef7eGRIlVWo2DKdUXKrCq8dBwtQ&s"
+}
+
+function mouseout(){
+    document.images[img1].src="https://fps.cdnpk.net/images/home/subhome-ai.webp?w=649&h=649"
+}
+
+function load(){
+    document.images[img1].src="https://th.bing.com/th/id/OIG1.wQ7nqzXG6LLji1s3MrOP"
 }

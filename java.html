@@ -18,10 +18,22 @@
 }
 
     </script>-->
-    <script src="java.js"></script>
+    <script>
+        function mouseover(){
+    document.images["img1"].src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR__zJOFi3ef7eGRIlVWo2DKdUXKrCq8dBwtQ&s"
+}
+
+function mouseout(){
+    document.images["img1"].src="https://fps.cdnpk.net/images/home/subhome-ai.webp?w=649&h=649"
+}
+
+function load(){
+    document.images["img1"].src="https://th.bing.com/th/id/OIG1.wQ7nqzXG6LLji1s3MrOP"
+}
+    </script>
 </head>
 
-<body>
+<body onload="load()">
     <!--<form name="myform" action="">
         enter name :<input type="text" name="customer">
         <input type="button" value="set cookie" onclick=" writecookie();"/>
@@ -32,6 +44,6 @@
    <!--- <form>
           <input type="button" value="say hello" onclick="hello();">
     </form>-->
-    <input type="button" onclick="myfunc();" value="hey">
+    <img name="img1" onmouseover="mouseover()" onmouseout="mouseout()">
 </body>
 </html>
