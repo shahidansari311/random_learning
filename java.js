@@ -1,4 +1,4 @@
-var act="3456";
+/*var act="3456";
 var pin;
 var count=0;
 do{
@@ -45,4 +45,16 @@ for(i=1;i<=num;i++){
 document.write("factorial :" + pro);
 document.write("<br/");
 
+*/
 
+function writecookie()
+{
+    if(document.myform.customer.value=="")
+    {
+        alert("enter some value");
+        return;
+    }
+    cookievalue= escape(document.myform.customer.value) + ":" ;
+    document.cookie= "name" + cokkievalue;
+    document.write("setting cookies : " + "name =" + cookievalue);
+}
