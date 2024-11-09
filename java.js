@@ -90,7 +90,7 @@ function load(){
     document.images["img1"].src="https://th.bing.com/th/id/OIG1.wQ7nqzXG6LLji1s3MrOP"
 }*/
 
-
+/*
 var num=parseInt(prompt("enter the number ","here"));
 var count=0;
 while(num>0){
@@ -98,3 +98,8 @@ while(num>0){
     count++;
 }
 document.write("digits :" , +count);
+*/
+
+function redirect(){
+    window.location="http://github.com/"
+}
