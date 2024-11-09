@@ -1,0 +1,19 @@
+var arr=new Array(7,8,2,1,4,3,6);
+var i,j,temp;
+document.write("<br>  before sort........<br>");
+for(i=0;i<6;i++){
+    document.write(arr[i] + "<br>");
+}
+for (i=0;i<6;i++){
+    for(j=0;j<5;j++){
+        if(arr[j]>arr[j+1]){
+            temp=arr[j];
+            arr[j]=arr[j+1];
+            arr[j+1]=temp;
+        }  
+    }
+}
+document.write("<br>  after sort........<br>");
+for(i=0;i<6;i++){
+    document.write(arr[i] + "<br>");
+}
