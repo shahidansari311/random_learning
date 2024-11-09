@@ -113,7 +113,7 @@ var message=(uid=="shahid" || pwd =="1234") ? "welcome" :"invalid user"
 alert(message);
 */
 
-var ch=prompt("enter a character","enter......");
+/*var ch=prompt("enter a character","enter......");
 switch(ch){
     case 'a':
     case 'e':
@@ -126,3 +126,23 @@ switch(ch){
         document.write(ch + "is special character or consonant");
         break;
 }
+        */
+
+
+
+/*var m1=parseInt("enter marks1 :");
+var m2=parseInt("enter marks2 :");
+var m3=parseInt("enter marks3 :");
+var total=m1+m2+m3;
+var per=total/3;
+alert(per);
+if (per>=90){
+    alert("grade A");
+}
+else if(per<90){
+    alert("Grade C");
+}
+else{
+    alert(error);
+}*/
+
