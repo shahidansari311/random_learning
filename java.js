@@ -106,8 +106,23 @@ document.write("digits :" , +count);
     */
 
 
-var uid=prompt("enter user id",'user id');
+/*var uid=prompt("enter user id",'user id');
 var pwd=prompt("enter password", "password");
 
 var message=(uid=="shahid" || pwd =="1234") ? "welcome" :"invalid user"
 alert(message);
+*/
+
+var ch=prompt("enter a character","enter......");
+switch(ch){
+    case 'a':
+    case 'e':
+    case 'i':
+    case 'o':
+    case 'u':
+        document.write( ch +" is vowel");
+        break;
+    default:
+        document.write(ch + "is special character or consonant");
+        break;
+}
