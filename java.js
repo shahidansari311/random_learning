@@ -17,3 +17,13 @@ document.write("<br>  after sort........<br>");
 for(i=0;i<6;i++){
     document.write(arr[i] + "<br>");
 }
+
+
+
+var i;
+var pro=1;
+var num= parseInt(prompt("enter any number","enter...."));
+for(i=1;i<=num;i++){
+    pro=pro*i;
+}
+document.write("factorial :" + pro);
