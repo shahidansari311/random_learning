@@ -59,6 +59,21 @@ document.write("<br/");
     document.write("setting cookies : " + "name =" + cookievalue);
 }*/
 
-function hello(){
+/*function hello(){
     document.write("hello world!");
+}*/
+
+function myfunc(){
+    var a=100
+    try{
+        var s = a.toUpperCase();
+        alert("value of a variable is :" + a);
+    }
+    catch(e)
+    {
+        alert("error");
+    }
+    finally{
+        alert("finally always execute");
+    }
 }
