@@ -106,12 +106,12 @@ document.write("digits :" , +count);
     */
 
 
-/*var uid=prompt("enter user id",'user id');
+var uid=prompt("enter user id",'user id');
 var pwd=prompt("enter password", "password");
 
 var message=(uid=="shahid" || pwd =="1234") ? "welcome" :"invalid user"
 alert(message);
-*/
+
 
 /*var ch=prompt("enter a character","enter......");
 switch(ch){
@@ -145,7 +145,7 @@ else if(per<90){
 else{
     alert(error);
 }*/
-
+/*
 var arr=new Array("imgab.jpeg","imgcd.jpeg","imgef.jpeg","imggh.jpeg");
 var i=1;
 var ref;
@@ -160,4 +160,4 @@ function start(){
 }
 function stop(){
     clearInterval(ref);
-}
+}*/
