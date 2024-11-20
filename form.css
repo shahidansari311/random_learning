@@ -1,0 +1,8 @@
+body{
+    background-color: rgb(88, 255, 172);
+    align-items: center;
+}
+fieldset{
+    height: 80px;
+    width: 150px;
+}

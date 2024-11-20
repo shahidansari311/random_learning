@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <h2>Event Registration</h2>
+    <form>
+        <label for="name">Name : </label>
+        <br/>
+        <input type="text" id="name">
+        <br>
+        <br/>
+        <label for="Emailid">Email :</label>
+        <br/>
+        <input type="email" id="Emailid">
+        <br>
+        <br/>
+        <label for="phone">Phone : </label>
+        <br/>
+        <input type="tel" id="phone">
+        <br>
+        <br/>
+        <label for="oct"> Occupation : </label>
+        <br/>
+        <select name="occupation" id="oct">
+            <option value="Student">Student</option>
+            <option value="Professional">Professional</option>
+            <option value="Others">Others</option>
+        </select>
+        <br/>
+        <br/>
+        <fieldset>
+        <legend>Type of Interest :</legend>
+        <input type="checkbox" name="html" id="html">
+        <label for="html">HTML</label>
+        <br/>
+        <input type="checkbox" name="css" id="CSS">
+        <label for="CSS">CSS</label>
+        <br/>
+        <input type="checkbox" name="js" id="js">
+        <label for="js">JAVASCRIPT</label>
+        </fieldset>
+        <br/>
+        <br/>
+        <label for="com">Comments : </label>
+        <br/>
+        <textarea name="com" id="com" cols="20" rows="5"></textarea>
+        <br/>
+        <br/>
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+        <br/>
+        <br/>
+    </form>
+</body>
+</html>
