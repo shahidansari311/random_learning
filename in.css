@@ -1,5 +1,5 @@
 body{
-    width: 50%;
+    
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-style: italic;
     line-height: 1.5;
@@ -17,4 +17,12 @@ section{
     border-radius: 10%;
     padding: 20px;
     text-decoration:line-through;
+}
+/*  position : fixed means fixed to window
+position sticky means to the tag only*/
+
+#ab{
+    float: right; 
+    height: 100px;
+    clear: right;
 }
