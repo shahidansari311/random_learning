@@ -20,20 +20,25 @@
         }
         #box1{
             background-color: rgb(6, 248, 248);
-            flex-grow: 5;
+            /*flex-grow: 5;*/
         }
         #box2{
             background-color: rgb(255, 0, 0);
-            order: 2;
-            flex-shrink: 5;
+            /*order: 2;
+            flex-shrink: 5;*/
         }
         #box3{
             background-color: rgb(47, 0, 255);
-            flex-basis: 400px;
+            /*flex-basis: 400px;*/
         }
         #box4{
             background-color: rgb(9, 255, 0);
-            align-self: center;
+            /*align-self: center;*/
+        }
+        @media(max-width:600px){
+            .container{
+                flex-direction: column-reverse;
+            }
         }
     </style>
 </head>
