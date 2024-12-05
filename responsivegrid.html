@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Grid</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100%;
+            width: 100%;
+            display: grid;
+            gap: 1rem;
+            background-color: blue;
+            padding: 10%;
+            /*grid-template-columns: repeat(3,1fr);*/
+            grid-template-areas: 
+                "header header header"
+                "Sidebar Content1 Content1"
+                "Sidebar content2 content3"
+                "footer footer footer";
+        }
+        .items{
+            border: 2px solid black;
+            background-color: aquamarine;
+            padding: 10px;
+        }
+        #header{
+            grid-area: header;
+        }
+        #Sidebar{
+            grid-area: Sidebar;
+        }
+        #Content1{
+            grid-area: Content1;
+        }
+        #content2{
+            grid-area: content2;
+        }
+        #content3{
+            grid-area: content3;
+        }
+        #footer{
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items" id="header">Header</div>
+        <div class="items" id="Sidebar">Sidebar</div>
+        <div class="items" id="Content1">Content</div>
+        <div class="items" id="content2">Content</div>
+        <div class="items" id="content3">Content</div>
+        <div class="items" id="footer">Footer</div>
+    </div>
+</body>
+</html>
