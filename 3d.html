@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D transform</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: aqua;
+            width: 100%;
+            height: 100%;
+        }
+        .container{
+            background-color: brown;
+            padding: 5rem;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 1rem;
+        }
+        .item{
+            padding: 2px;
+            height: 150px;
+            width: 150px;
+            background-color: burlywood;
+            border: 2px solid black;
+        }
+        #rotatex:hover{
+            transform: rotateX(65deg);
+        }
+        #rotatey:hover{
+            transform:rotateY(45deg) ;
+        }
+        #rotatez:hover{
+            transform:rotatez(45deg) ;
+        }
+        #translatex:hover{
+            transform: translateX(100px);
+        }
+        #translatey:hover{
+            transform: translateY(100px);
+        }
+        #translatez:hover{
+            transform: perspective(300px) translatez(100px);
+        }
+        #scalex:hover{
+            transform: scaleX(3);
+        }
+        #scaley:hover{
+            transform: scaleY(3);
+        }
+        #scalez:hover{
+            transform: perspective(300px) scaleZ(3) rotateY(30deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item" id="rotatex">Rotate X</div>
+        <div class="item" id="rotatey">Rotate Y</div>
+        <div class="item" id="rotatez">Rotate Z</div>
+        <div class="item" id="translatex">translate X</div>
+        <div class="item" id="translatey">translate Y</div>
+        <div class="item" id="translatez">translate Z</div>
+        <div class="item" id="scalex">Scale X</div>
+        <div class="item" id="scaley">Scale Y</div>
+        <div class="item" id="scalez">Scale Z</div>
+    </div>
+</body>
+</html>
+<!--Skew to tilt-->
