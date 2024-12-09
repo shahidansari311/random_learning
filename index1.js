@@ -33,16 +33,16 @@ console.log(status);
 // console.log(~(5));
 // console.log(5<<1);
 // console.log(10>>1);
-age=25;
-if (age==18){
-    console.log("vote");
-}
-else if(age==25){
-    console.log("A");
-}
-else{
-    console.log("no");
-}
+// age=25;
+// if (age==18){
+//     console.log("vote");
+// }
+// else if(age==25){
+//     console.log("A");
+// }
+// else{
+//     console.log("no");
+// }
 
 // let num=3;
 // switch(num) {
@@ -55,11 +55,11 @@ else{
 //     case 4:console.log("D");
 //     break;
 // }
-console.log("Shahid");
+// console.log("Shahid");
 
-for(let a=1;a<=15;a=a+1){
-    console.log("Shahid");
-}
+// for(let a=1;a<=15;a=a+1){
+//     console.log("Shahid");
+// }
 
 // for (let b=1;b<=6;b++){
 //     if(b==4)
@@ -77,14 +77,46 @@ for(let a=1;a<=15;a=a+1){
 //     console.log("Hii");
 // }
 
-let i=1;
-do{
-    console.log("A");
-    i++;
-}while(i<=10);
+// let i=1;
+// do{
+//     console.log("A");
+//     i++;
+// }while(i<=10);
 
-let op="Shahid";
-let op1="Ansari";
-let ac=`${op} ${op1}`;
-console.log(op[3]);
-console.log();
+// let op="Shahid";
+// let op1="Ansari";
+// let ac=`${op} ${op1}`;
+// console.log(op[3]);
+// console.log();
+
+
+// function x(){
+//     console.log("Hii");
+// }
+// function y(){
+//     console.log("HEllo");
+// }
+// // y()
+// // x()
+
+// function coun(num){
+//     console.log(num);
+// }
+// // coun(100);
+
+// function getsum(a,b,c){
+//     let sum=a+b+c;
+//     return sum;
+// }
+
+// let a=getsum(2,5,6);
+// console.log(a);
+
+// console.log("A");
+
+
+function gete(x,y) {
+    let a=x**y;
+    return a;
+}
+console.log(gete(2,5));
