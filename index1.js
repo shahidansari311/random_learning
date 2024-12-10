@@ -115,8 +115,71 @@ console.log(status);
 // console.log("A");
 
 
-function gete(x,y) {
-    let a=x**y;
-    return a;
+// function gete(x,y) {
+//     let a=x**y;
+//     return a;
+// }
+// console.log(gete(2,5));
+
+
+// let obj={
+//     name:"Shahid",
+//     age:18,
+//     wieght:59,
+//     greet:function(){
+//         console.log("Hello jii");
+//     }
+// };
+
+// console.log(obj);
+// obj.greet();
+
+// let arr=[1,2,3,4];
+// // arr.unshift("Shahid");
+// arr.push(20);
+// // arr.slice(2,4);
+// // arr.splice(1,2,"S");
+// // arr.map(number) => {
+
+// // }
+// // filter
+// // map
+// console.log(arr);
+
+
+// REDUCE
+
+// let arr=[10,20,30,50];
+// let a= arr.reduce((arr,curr)=>{
+//     return arr+curr;
+// }, 0);
+// console.log(a);
+
+// sort
+
+
+// let arr=[1,5,4,8,9,6,7];
+// console.log(arr.sort());
+// arr.forEach((value,index) =>{
+//     console.log("Number",value,"Index",index);
+// });
+// saymyname("Shahid");
+
+// function saymyname(fn){
+//     console.log(fn);
+// }
+
+// let age=25;
+
+// console.log(age);
+
+function greetme(greet,fullname){
+    console.log("hello",fullname);
+    greet();
 }
-console.log(gete(2,5));
+function greet(){
+    console.log("Greeting of the day");
+}
+
+
+greetme(greet,"shahid");
