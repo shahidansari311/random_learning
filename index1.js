@@ -173,13 +173,20 @@ console.log(status);
 
 // console.log(age);
 
-function greetme(greet,fullname){
-    console.log("hello",fullname);
-    greet();
-}
-function greet(){
-    console.log("Greeting of the day");
-}
+// function greetme(greet,fullname){
+//     console.log("hello",fullname);
+//     greet();
+// }
+// function greet(){
+//     console.log("Greeting of the day");
+// }
 
 
-greetme(greet,"shahid");
+// greetme(greet,"shahid");
+
+// Temporal deadzone
+// console.log(a);
+// var a=100;
+// console.log(a);
+
+
