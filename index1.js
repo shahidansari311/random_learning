@@ -268,3 +268,31 @@ console.log(status);
 // }
 
 // console.log(dast);
+
+// Error Handling
+// compile time error
+
+// console.log(x);
+// try{
+//     console.log("try block starts");
+//     console.log(x);
+//     console.log("try block ends");
+// }
+
+// catch(e){
+//     console.log("catch block");
+//     console.log("Error in",e);
+    
+// }
+// finally{
+//     console.log("always run");
+// }
+
+
+// lets create a custom error
+// try{
+//     console.log(x);
+// }
+// catch(e){
+//     throw new Error("Declare karo");
+// }
