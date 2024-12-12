@@ -190,3 +190,81 @@ console.log(status);
 // console.log(a);
 
 
+// classes
+// class human{
+//     age=13; 
+//     // public
+//     #wt=80;
+//     //  private
+//     ht=180;
+
+//     constructor(newage,newheight){
+//         this.age=newage;
+//         this.#wt=newheight;
+//     }
+//     get fetchwt(){
+//         return this.#wt;
+//     }
+//     walking() {
+//         console.log("A");
+//     }
+
+//     running(){
+//         console.log("B");
+//     }
+// }
+// let obj=new human(5000,190);
+// console.log(obj.fetchwt);
+// obj.walking();
+
+
+
+
+
+
+// function sayname(name="Shahid"){
+//     console.log("my name is",name);
+// }
+
+// sayname("abcd");
+
+// console.log(Math.PI);
+
+
+// let date=new  Date("October 03 2006");
+
+// console.log(date);
+// console.log(Date());
+// console.log();
+
+
+// object cloning
+// let src = {
+//     age:10,
+//     wt:60,
+//     ht:160
+// };
+
+// obj.color="white";
+
+// console.log(obj);
+
+// let dat={...src};
+// src.age=90;
+// console.log(src);
+// console.log(dat);
+
+// let dat=Object.assign({},src);
+// src.age=90;
+// console.log(dat);
+
+// let dast={};
+
+// for(let key in src){
+//     let newkey=key;
+//     let newvalue=src[key];
+
+//     dast[newkey]=   newvalue;
+// }
+
+// console.log(dast);
