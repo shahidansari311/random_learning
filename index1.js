@@ -296,3 +296,56 @@ console.log(status);
 // catch(e){
 //     throw new Error("Declare karo");
 // }
+
+/*
+JS DOM manipulation
+window main
+.open()
+.close()
+document.getElementById("para");
+document.getelementbyclass("");
+shahid ansari 
+document.getelementbytagname();
+document.queryselector(#para);
+
+*/
+
+
+// let mydiv = document.querySelector("#heading");
+
+// let newElement = document.createElement("span");
+// newElement.textContent= "Shahid";
+
+// mydiv.insertAdjacentElement('beforebegin', newElement);
+
+// let parent=document.querySelector();
+// let child=document.querySelector();
+// parent.removeChild(child);
+
+
+
+// function changeText(){
+//     let fpara=document.getElementById("para");
+//     fpara.textContent="Hello shahid"
+// }
+
+// let fpara=document.getElementById("para");
+// fpara.addEventListener("click",changeText)
+
+// let a=document.getElementById("abc");
+
+// a.addEventListener("click",function(event){
+//     event.preventDefault();
+//     a.textContent="click done"
+// });
+
+let paras=document.querySelectorAll("p");
+
+function alerttt(event) {
+    alert("you have clicked on para : " + event.target.textContent );
+}
+
+for(let i=0; i<paras.length;i++){
+    let para=paras[i];
+    para.addEventListener('click' ,alerttt);
+}
