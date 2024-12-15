@@ -339,13 +339,82 @@ document.queryselector(#para);
 //     a.textContent="click done"
 // });
 
-let paras=document.querySelectorAll("p");
+// let paras=document.querySelectorAll("p");
 
-function alerttt(event) {
-    alert("you have clicked on para : " + event.target.textContent );
-}
+// function alerttt(event) {
+//     alert("you have clicked on para : " + event.target.textContent );
+// }
 
-for(let i=0; i<paras.length;i++){
-    let para=paras[i];
-    para.addEventListener('click' ,alerttt);
-}
+// for(let i=0; i<paras.length;i++){
+//     let para=paras[i];
+//     para.addEventListener('click' ,alerttt);
+// }
+
+
+//cod1
+// const t1=performance.now()
+
+// for(let i=1;i<=100;i++){
+//     let para=document.createElement("p");
+//     para.textContent="this is para "+i;
+//     document.body.appendChild(para);
+// }
+
+// const t2=performance.now()
+
+// console.log(t2-t1);
+
+// //code2
+
+
+// const t3=performance.now();
+
+// let mydiv=document.createElement("div");
+// for(let i=1;i<=100;i++){
+//     let para=document.createElement("p");
+//     para.textContent="This is para "+ i;
+//     mydiv.appendChild(para);
+// }
+// document.body.appendChild(mydiv);
+
+// const t4=performance.now();
+
+// console.log(t4-t3);
+
+
+//best code
+// const t1=performance.now();
+// let fragment=document.createDocumentFragment();
+
+// for(let i=1;i<=100;i++){
+//     let para=document.createElement("p");
+//     para.textContent="This is para "+ i;
+//     fragment.appendChild(para);
+// }
+// document.body.appendChild(fragment);
+
+
+// const t2=performance.now();
+// console.log(t2-t1);
+
+
+// function saymyname(){
+//     console.log("Hii");
+//     document.write("hello");
+// }
+// setTimeout(saymyname,5000);
+// console.log("Shahid");
+
+// let firstPromise=new Promise((resolve,reject) =>{
+//     console.log("Shahid");
+//     reject(new Error("new error") );
+
+// });
+
+let firstPromise=new Promise((resolve,reject)=>{
+
+    setTimeout(function saymayname(){
+        console.log("Shahid");
+    },10000);
+        return 1;
+});
