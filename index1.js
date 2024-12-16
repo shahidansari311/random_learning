@@ -411,10 +411,24 @@ document.queryselector(#para);
 
 // });
 
-let firstPromise=new Promise((resolve,reject)=>{
+// let firstPromise=new Promise((resolve,reject)=>{
 
-    setTimeout(function saymayname(){
-        console.log("Shahid");
-    },10000);
-        return 1;
-});
+//     setTimeout(function saymayname(){
+//         console.log("Shahid");
+//     },10000);
+//         return 1;
+// });
+// console.log("abcdefghijklmnopqrstuvwxyz");
+
+// async function ab() {
+//     setTimeout(function() {
+//         console.log("Ancdd");
+//     },3000);
+// }
+// ab();
+
+async function geta() {
+    let re= await fetch("https://jsonplaceholder.typicode.com/posts");
+    console.log(re);
+}
+geta();
