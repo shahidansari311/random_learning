@@ -427,8 +427,17 @@ document.queryselector(#para);
 // }
 // ab();
 
-async function geta() {
-    let re= await fetch("https://jsonplaceholder.typicode.com/posts");
-    console.log(re);
-}
-geta();
+// async function geta() {
+//     let re= await fetch("https://jsonplaceholder.typicode.com/posts");
+//     console.log(re);
+// }
+// geta();
+
+// function inn(){
+//     let name="Shahid";
+//     function dis(){
+//         document.write(name);
+//     }
+//     dis();
+// }
+// inn();
