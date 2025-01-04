@@ -3,113 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Dev</title>
+    <title>Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="input.css">
 </head>
-<!--COMMENT-->
-<body>
-    <script src="forjava.js"></script>
-    <button>Click here</button>
-    <ul>
-        <li>Home</li>
-        <li>About</li>
-    </ul>
-    <ol>
-        <li>Home</li>
-        <li>About</li>
-    </ol>
-    <table >
-        <tr>
-            <th>first</th>
-            <th>second</th>
-            <th>third</th>
-        </tr>
-        <tr>
-            <td>HTML</td>
-            <td>CSS</td>
-            <td>JAVA</td>
-        </tr>
-    </table>
-    <h3><a href="https://www.google.com" target="_blank" style="text-decoration: none;"> Hyperlink </a></h3>
-    <p>
-    <img src="abc.jpg" height="300" width="300">
-    </p>
-    <div>Shahid</div>
-    <div>Ansari</div>
-
-    <span>Shahid</span>
-    <span>Ansari</span>
-    <div><em>Hello</em><span style="display: block;"><strong>World</strong></span></div>
-    <div style="border:solid #ff0004 5px;">Hello<span>World</span></div>
-    <p>
-
-
-
-
-    <form action="submitme.php" method="post" align="center">
-        <label for="username">username :</label>
-        <input type="text" name="username" value="">
-        <br>
-        <label for="password" >password :</label>
-        <input type="password" name="password" value="">
-        <br>
-        <textarea rows="5" cols="5" >More </textarea>
-        <br>
-        <select>
-            <option>A</option>
-            <option>B</option>
-            <option>C</option>
-        </select>
-        <br>
-        <input type="radio" name="radio" value="html">
-        HTML
-        <input type="checkbox" name="checkbox" value="html">
-        HTML
-        <p>
-            html5 type1:<br>
-            <input type="date" name="date" min="2015-07-07" tabindex="2">
-            <br>
-            html5 type2<br>
-            <input type="number" name="number" placeholder="5" max="10" min="0" value="5">
-            <br>
-            html5 type3<br>
-            <input type="color" name="color">
-            <br>
-            html5 type4<br>
-            <input type="email" name="email">
-            <br>
-            html5 type 5<br>
-            <input type="range" name="name">
-            <br>
-            html5 type6<br>
-            <input type="datetime-local" name="datetime">
-            <br>
-            html5 type7<br>
-            <input type="url" name="url">
-            <br>
-        </p>
-        <input type="submit" value="submit">
-    </form>
-    </p>
-    <p>
-        <article>
-            <header>Head</header>
-            <section><header>
-                Shahid
-            </header>
-            </section>
-            <section>
-                Ansari
-            </section>
-            <footer>Foot</footer>
-        </article>
-    </p>
-
-    <nav>
-        <ul>
-            <li><a href="#">A</a></li>
-            <li>B</li>
-            <li>C</li>
+<body class="bg-red-600">
+    <nav class="px-4 py-4 bg-purple-400 text-white ">
+        <ul class="flex gap-10 ">
+            <li class="mx-2 cursor-pointer">Home</li>
+            <li class="mx-2 cursor-pointer">About</li>
+            <li class="mx-2 cursor-pointer">Contact</li>
         </ul>
     </nav>
+    <!--<div class="container">
+        <h1 class="text-blue-500">
+            this is blue text.
+        </h1>
+    </div> -->
 </body>
 </html>
