@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        .box1,.box2,.box3,.box4,.box5{
+        .box{
             height: 100px;
             width: 100px;
             border: 2px solid black;
@@ -13,21 +14,37 @@
         }
     </style>
 </head>
+
 <body>
     <!--
 given 5 boxex assign a random color and and andom background 
  -->
-<div class="boxcontainer">
-    <div class="box1">Hello</div>
-    <div class="box2"></div>
-    <div class="box3"></div>
-    <div class="box4"></div>
-    <div class="box5"></div>
-</div>
-<script>
-    document.querySelector(".box1").style.color="red";
-    document.querySelector(".box1").style.backgroundColor="yellow";
-</script>
+    <div class="boxcontainer">
+        <div class="box">Hello</div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    <script>
+        // document.querySelector(".box1").style.color = "red";
+        // document.querySelector(".box1").style.backgroundColor = "yellow";
+
+        let boxex = document.querySelector(".boxcontainer").children;
+
+
+        function getrandom() {
+            let val1 = Math.ceil(Math.random()*255);
+            let val2 = 124;
+            let val3 = 111;
+            return `rgb(${val1},${val2},${val3})`
+        }
+        Array.from(boxex).forEach(e =>{
+            e.style.backgroundColor= getrandom();
+            e.style.Color= getrandom();
+        })
+    </script>
 
 </body>
+
 </html>
