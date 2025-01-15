@@ -19,15 +19,18 @@
         </button> -->
     </div>
     <script >
-        document.querySelector(".child").addEventListener("click", ()=>{
+        document.querySelector(".child").addEventListener("click", (e)=>{
+            e.stopPropagation()
             alert("Clicked A");
         })
         
-        document.querySelector(".childcontainer").addEventListener("click", ()=>{
+        document.querySelector(".childcontainer").addEventListener("click", (e)=>{
+            e.stopPropagation()
             alert("Clicked B");
         })
         
-        document.querySelector(".container").addEventListener("click", ()=>{
+        document.querySelector(".container").addEventListener("click", (e)=>{
+            e.stopPropagation()
             alert("Clicked C");
         })
     </script>
