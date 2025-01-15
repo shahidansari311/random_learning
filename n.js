@@ -1,4 +1,4 @@
 let button=document.getElementById("btn");
-button.addEventListener("click",()=>{
+button.addEventListener("dblclick",()=>{
     document.querySelector(".box").innerHTML="Shahid";
 })
