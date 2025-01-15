@@ -1,19 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Events</title>
 </head>
+
 <body>
     <div class="container">
-        <div class="box">
-            hey i am shahid
-        </div>
-        <button id="btn">
+        <span class="childcontainer">
+            <div class="child">
+                I am a child
+            </div>
+        </span>
+        <!-- <button id="btn">
             Click here
-        </button>
+        </button> -->
     </div>
-    <script src="n.js"></script>
+    <script >
+        document.querySelector(".child").addEventListener("click", ()=>{
+            alert("Clicked A");
+        })
+        
+        document.querySelector(".childcontainer").addEventListener("click", ()=>{
+            alert("Clicked B");
+        })
+        
+        document.querySelector(".container").addEventListener("click", ()=>{
+            alert("Clicked C");
+        })
+    </script>
 </body>
+
 </html>
