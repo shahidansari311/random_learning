@@ -26,7 +26,21 @@ let prom1 = new Promise((resolve, reject) => {
     }
 })
 
-
-prom1.then((a) => {
-    console.log(a);
+let prom2 = new Promise((resolve, reject) => {
+    let b = Math.random()
+    if (b < 0.5) {
+        reject("No value 2");
+    }
+    else {
+        setTimeout(() => {
+            console.log('yes 2');
+            resolve("shahid 2");
+        }, 1000);
+    }
 })
+
+let p3 = Promise.allSettled([prom1, prom2]);
+p3.then((c)=>{
+    console.log(c);0
+}).catch(console.error("eroor"));
+
