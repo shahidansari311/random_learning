@@ -12,35 +12,59 @@
 
 // loadscript("https://cdnjs.cloudflare.com/ajax/libs/prism/9000.0.1/prism.min.js",callback)
 
-console.log('This is promises');
-let prom1 = new Promise((resolve, reject) => {
-    let b = Math.random()
-    if (b < 0.5) {
-        reject("No value");
-    }
-    else {
+// console.log('This is promises');
+// let prom1 = new Promise((resolve, reject) => {
+//     let b = Math.random()
+//     if (b < 0.5) {
+//         reject("No value");
+//     }
+//     else {
+//         setTimeout(() => {
+//             console.log('yes');
+//             resolve("shahid");
+//         }, 3000);
+//     }
+// })
+
+// let prom2 = new Promise((resolve, reject) => {
+//     let b = Math.random()
+//     if (b < 0.5) {
+//         reject("No value 2");
+//     }
+//     else {
+//         setTimeout(() => {
+//             console.log('yes 2');
+//             resolve("shahid 2");
+//         }, 1000);
+//     }
+// })
+
+// let p3 = Promise.allSettled([prom1, prom2]);
+// p3.then((c)=>{
+//     console.log(c);0
+// }).catch(console.error("eroor"));
+
+async function getdata() {
+    return new Promise((resolve, reject) => {
         setTimeout(() => {
-            console.log('yes');
-            resolve("shahid");
-        }, 3000);
-    }
-})
+            resolve(455)
+        }, 3500);
+    })
+}
+async function main() {
+    console.log('loading modules');
 
-let prom2 = new Promise((resolve, reject) => {
-    let b = Math.random()
-    if (b < 0.5) {
-        reject("No value 2");
-    }
-    else {
-        setTimeout(() => {
-            console.log('yes 2');
-            resolve("shahid 2");
-        }, 1000);
-    }
-})
+    console.log("Do something");
 
-let p3 = Promise.allSettled([prom1, prom2]);
-p3.then((c)=>{
-    console.log(c);0
-}).catch(console.error("eroor"));
+    console.log('load data');
 
+    let data = await getdata()
+    console.log(data);
+
+    console.log('process data');
+
+
+
+}
+
+main()
