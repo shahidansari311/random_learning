@@ -11,7 +11,15 @@
 // }
 
 // loadscript("https://cdnjs.cloudflare.com/ajax/libs/prism/9000.0.1/prism.min.js",callback)
+   
+console.log('This is promises');
+let prom1 = new Promise((resolve, reject) => {
+    setTimeout(() => {
+        console.log('yes');
+        resolve("shahid");
+    }, 3000);
+})
 
-alert('');
-console.log('');
-
+prom1.then((a)=>{
+    console.log(a);
+})
