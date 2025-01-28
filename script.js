@@ -32,27 +32,44 @@
 // console.log(obj);
 
 
-class Animal {
-    constructor(name) {
-        this.name=name;
-        console.log("Object is created .....");
-    }
-    eats() {
-        console.log('Abcd');
-    }
-    jumps() {
-        console.log('cdbf');
-    }
+// class Animal {
+//     constructor(name) {
+//         this.name=name;
+//         console.log("Object is created .....");
+//     }
+//     eats() {
+//         console.log('Abcd');
+//     }
+//     jumps() {
+//         console.log('cdbf');
+//     }
+// }
+
+// class Lion extends Animal{
+
+// }
+
+
+// let a = new Animal("Shahid");
+// console.log(a);
+
+
+// let l=new Lion("Abcd");
+// console.log(l);
+
+
+
+
+async function sleep() {
+    return new Promise((resolve,reject)=>{
+        setTimeout(() => {
+            resolve(45)
+        }, 1000);
+    })
 }
 
-class Lion extends Animal{
+( async function main(){
+    let a= await sleep();
+    console.log(a )
+})()
 
-}
-
-
-let a = new Animal("Shahid");
-console.log(a);
-
-
-let l=new Lion("Abcd");
-console.log(l);
