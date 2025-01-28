@@ -1,25 +1,32 @@
-let a = prompt("enter a number");
-let b = prompt("enter a number");
-if (isNaN(a) || isNaN(b)) {
-    throw SyntaxError("this is not a number");
+// let a = prompt("enter a number");
+// let b = prompt("enter a number");
+// if (isNaN(a) || isNaN(b)) {
+//     throw SyntaxError("this is not a number");
+// }
+// let s = parseInt(a) + parseInt(b);
+
+// console.log('sum is', s);
+
+// function main() {
+//     let x=1;
+//     try {
+//         console.log('Error ', s * x);
+//         return true
+//     } catch (error) {
+//         console.log('Error occured');
+//         return false
+//     }
+//     finally {
+//         console.log('End');
+//     }
+// }
+
+
+// let c=main()
+
+
+let obj={
+    "a":1,
+    "name":"shahid",    
 }
-let s = parseInt(a) + parseInt(b);
-
-console.log('sum is', s);
-
-function main() {
-    let x=1;
-    try {
-        console.log('Error ', s * x);
-        return true
-    } catch (error) {
-        console.log('Error occured');
-        return false
-    }
-    finally {
-        console.log('End');
-    }
-}
-
-
-let c=main()
+console.log(obj);
