@@ -45,5 +45,14 @@ class Animal {
     }
 }
 
+class Lion extends Animal{
+
+}
+
+
 let a = new Animal("Shahid");
 console.log(a);
+
+
+let l=new Lion("Abcd");
+console.log(l);
