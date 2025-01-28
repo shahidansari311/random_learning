@@ -1,6 +1,8 @@
 let a=prompt("enter a number");
 let b=prompt("enter a number");
-
-let s=a+b;
+if(isNaN(a) || isNaN(b)){
+    throw SyntaxError("this is not a number");
+}
+let s=parseInt(a)+ parseInt(b);
 
 console.log('sum is',s);
