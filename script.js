@@ -25,8 +25,25 @@
 // let c=main()
 
 
-let obj={
-    "a":1,
-    "name":"shahid",    
+// let obj={
+//     "a":1,
+//     "name":"shahid",    
+// }
+// console.log(obj);
+
+
+class Animal {
+    constructor(name) {
+        this.name=name;
+        console.log("Object is created .....");
+    }
+    eats() {
+        console.log('Abcd');
+    }
+    jumps() {
+        console.log('cdbf');
+    }
 }
-console.log(obj);
+
+let a = new Animal("Shahid");
+console.log(a);
