@@ -6,3 +6,13 @@ if(isNaN(a) || isNaN(b)){
 let s=parseInt(a)+ parseInt(b);
 
 console.log('sum is',s);
+
+
+try {
+    console.log('Error ',s*x);
+} catch (error) {
+    console.log('Error occured');
+    
+}
+
+
