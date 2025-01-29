@@ -68,8 +68,11 @@ async function sleep() {
     })
 }
 
-( async function main(){
-    let a= await sleep();
-    console.log(a )
+(async function main(){
+    // let a= await sleep();
+    // console.log(a)
+    let [x,y,...rest]=[1,2,4,5,7,9,2,10];
+    console.log(x,y,rest);
+    
 })()
 
