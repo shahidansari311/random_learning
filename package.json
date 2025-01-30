@@ -15,7 +15,7 @@
   },
   "name": "spotify",
   "version": "1.0.0",
-  "description": "this is a spotify clone for my app",
+  "description": "this",
   "main": "server.js",
   "repository": {
     "type": "git",
