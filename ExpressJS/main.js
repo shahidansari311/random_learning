@@ -2,23 +2,19 @@ const express = require('express')
 const app = express()
 const port = 3000
 
-
 app.use(express.static("public"))
 
 app.get('/', (req, res) => {
   res.send('Hello World!')
+  console.log("Hii its a get request")
 })
 
-app.get('/About', (req, res) => {
-  res.send('About Us')
+
+app.post('/', (req, res) => {
+  res.send('Hello World Post! ')
+  console.log("Hii its a get request")
 })
 
-app.get('/blog/:slug', (req, res) => {
-  res.send(`Hello ${req.params.slug}`)
-})
-app.get('/Home', (req, res) => {
-  res.send('This is homepage !')
-})
 
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`)
