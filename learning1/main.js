@@ -1,4 +1,7 @@
 const fs=require("fs")
-console.log(fs);
+// console.log(fs);
 
-fs.writeFileSync("shahid.text","Hello I am Shahid");
+// fs.writeFileSync("shahid.text","Hello I am Shahid");
+fs.writeFile("Shahid2.txt","Hello this is second text file wjich was created using node js", ()=>{
+    console.log("done writing and creating")
+})
