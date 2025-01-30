@@ -17,7 +17,6 @@
   "version": "1.0.0",
   "description": "this",
   "main": "myserver.js",
-  "type":"module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/shahidansari310/learning.git"
