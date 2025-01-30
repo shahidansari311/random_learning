@@ -12,6 +12,9 @@ app.get('/index', (req, res) => {
   console.log("Hii its index")
   res.sendFile("templates/index.html",{root:__dirname})
 })
+app.get('/api', (req, res) => {
+  res.json({a:1,b:2,c:3})
+})
 
 
 app.post('/', (req, res) => {
