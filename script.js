@@ -76,3 +76,4 @@ async function sleep() {
     
 })()
 
+// let and const cannot be used before but var can be used
