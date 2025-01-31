@@ -7,7 +7,8 @@ app.set("view engine","ejs");
 app.get('/', (req, res) => {
     let sitename="Abcdd"
     let searchtext="search now"
-    res.render("index", {sitename:sitename,searchtext:searchtext})
+    let arr=[1,5,55,8,6]
+    res.render("index", {sitename:sitename,searchtext:searchtext,arr})
 })
 
 app.listen(port, () => {
