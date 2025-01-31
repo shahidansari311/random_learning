@@ -1,0 +1,1 @@
+you have to write a node.js program to clear clutter inside of a directory and oragnise the content of directory into different folders

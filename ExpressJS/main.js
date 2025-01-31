@@ -1,12 +1,17 @@
 const express = require('express')
 const app = express()
 const port = 3000
+const fs=require("fs")
+const blog=require("./routes/blog")
 
 // app.use(express.static("public"))
 
+app.use("/blog",blog)
+
 // MIDDLEWARE
 app.use((req, res, next)=> {
-  console.log('LOGGED')
+  fs.appendFileSync("logs.txt",`${Date.now()} is a ${req.method} \n`)
+  console.log(`${Date.now()} is a ${req.method}`)
   next()
 })
 
