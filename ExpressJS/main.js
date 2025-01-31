@@ -2,14 +2,18 @@ const express = require('express')
 const app = express()
 const port = 3000
 
-app.use(express.static("public"))
+// app.use(express.static("public"))
+
+// MIDDLEWARE
+app.use((req, res, next)=> {
+  console.log('LOGGED')
+  next()
+})
 
 app.get('/', (req, res) => {
   res.send('Hello World!')
-  console.log("Hii its a get request")
 })
 app.get('/index', (req, res) => {
-  console.log("Hii its index")
   res.sendFile("templates/index.html",{root:__dirname})
 })
 app.get('/api', (req, res) => {
@@ -19,7 +23,6 @@ app.get('/api', (req, res) => {
 
 app.post('/', (req, res) => {
   res.send('Hello World Post! ')
-  console.log("Hii its a get request")
 })
 
 
