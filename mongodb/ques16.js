@@ -1,0 +1,1 @@
+// dummy generator data  in a company collection employee format{name:"",salary:45000,language:python,city:hfj,ismanager:true}\
