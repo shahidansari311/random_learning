@@ -8,4 +8,5 @@ const dataSchema = new mongoose.Schema({
     isManager: Boolean
 });
 
-export const g = mongoose.model("Data generator", dataSchema);
+export const employee = mongoose.model("Data generator", dataSchema);
+export default employee
