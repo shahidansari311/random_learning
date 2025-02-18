@@ -8,4 +8,4 @@ const dataSchema = new mongoose.Schema({
     isManager: Boolean
 });
 
-export const generator = mongoose.model("Data generator", dataSchema);
+export const g = mongoose.model("Data generator", dataSchema);
