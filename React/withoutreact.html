@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A document without react</title>
+</head>
+<body>
+    <div id="n">0</div>
+    <button id="btn">Click me</button>
+    <script>
+        document.getElementById("btn").addEventListener("click",()=>{
+            let num=parseInt(document.getElementById("n").innerHTML)
+            document.getElementById("n").innerHTML= num+1;
+        })
+    </script>
+</body>
+</html>
