@@ -1,33 +1,25 @@
 import React from 'react'
-import { motion } from "motion/react"
+import { anticipate, motion } from "motion/react"
 
 const App = () => {
   
   return (
     <div>
-      <motion.div  
-      animate={{ 
-        x:200,
-        rotate:360,
-        // y:200,
-        
-      }} 
-      transition= {{duration: 2 }}
-      className='box '>
-
-      </motion.div>
-      <motion.div 
+      <motion.img 
+      initial={{
+        x:250,
+      }}
       animate={{
-        x:200,
-        y:100,
-        scale:1.5,
+        x:1000,
         rotate:360
       }}
       transition={{
         duration:2,
-        delay:2
+        delay:1,
+        repeat:Infinity,
+        ease:anticipate,
       }}
-      className="circle "></motion.div>
+      src="https://pnganime.com/web/image-thumbnails/49/563-md.png" alt="" />
     </div>
   )
 }
