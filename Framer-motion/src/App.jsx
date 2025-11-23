@@ -6,18 +6,19 @@ const App = () => {
   return (
     <div>
       <motion.div
-      initial={{
-        x:0,
-        y:0
+      drag
+      whileDrag={{
+        scale:0.5,
+         
       }}
-      animate={{
-        x:[0,800,800,0,0],
-        y:[0,0,400,400,0],
-        rotate:[0,360,0,-360]
-      }}   
-      transition={{
-        duration:5
-      }}   
+      dragConstraints={{
+        left:0,
+        top:0,
+        right:1000
+        ,
+        bottom:500
+      }}
+      // dragDirectionLock='true'
       className='box'>
 
       </motion.div>
