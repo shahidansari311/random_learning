@@ -1,27 +1,5 @@
-* {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  /* background-color: #242424; */
-}
+@import "tailwindcss";
 body{
+  color: white;
   background-color: #242424;
 }
-.box{
-  height: 200px;
-  width: 200px;
-  background-color: crimson;
-  border: 3px solid rgb(255, 255, 255);
-}
-
-.circle{
-  height: 200px;
-  width: 200px;
-  background-color: cadetblue;
-  border: 3px dotted black;
-  border-radius: 100%;
-}
-
