@@ -5,21 +5,21 @@ const App = () => {
   
   return (
     <div>
-      <motion.img 
+      <motion.div
       initial={{
-        x:250,
+        x:0,
+        y:0
       }}
       animate={{
-        x:1000,
-        rotate:360
-      }}
+        x:[0,800,800,0,0],
+        y:[0,0,400,400,0],
+      }}   
       transition={{
-        duration:2,
-        delay:1,
-        repeat:Infinity,
-        ease:anticipate,
-      }}
-      src="https://pnganime.com/web/image-thumbnails/49/563-md.png" alt="" />
+        duration:5
+      }}   
+      className='box'>
+
+      </motion.div>
     </div>
   )
 }
