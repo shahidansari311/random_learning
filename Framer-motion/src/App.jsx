@@ -7,12 +7,27 @@ const App = () => {
     <div>
       <motion.div  
       animate={{ 
-        x:100,
-        y:200
+        x:200,
+        rotate:360,
+        // y:200,
+        
       }} 
+      transition= {{duration: 2 }}
       className='box '>
 
       </motion.div>
+      <motion.div 
+      animate={{
+        x:200,
+        y:100,
+        scale:1.5,
+        rotate:360
+      }}
+      transition={{
+        duration:2,
+        delay:2
+      }}
+      className="circle "></motion.div>
     </div>
   )
 }
